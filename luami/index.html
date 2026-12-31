@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lúa Mì Bakery - Bánh ngọt mỗi ngày</title>
+</head>
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Lúa Mì Bakery</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#banh-ngot">Bánh ngọt</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-banh.html">Đặt bánh</a></li>
+        </ul>
+      </nav>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      <form class="search-form">
+        <label for="">Tìm bánh</label>
+        <input type="text" id="tu-khoa" placeholder="Bánh kem, mousse...">
+        <button type="submit">Tìm</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <h1>Bánh tươi nướng mỗi sáng</h1>
+    <img class="banner" src="images/banner.jpg" alt="Ảnh giới thiệu Lúa Mì Bakery" width="1200" height="400">
+
+    <section id="banh-ngot">
+      <h2 class="section-title">Bánh bán chạy</h2>
+      <div class="card-list">
+        <article class="card">
+          <span class="badge">Mới</span>
+          <img src="images/banh-ngot-1.jpg" width="600" height="400">
+          <h3>Bánh kem dâu</h3>
+          <p>Cốt bông lan, kem tươi, dâu Đà Lạt.</p>
+          <div class="card-footer">
+            <span class="price">250.000đ</span>
+            <a class="btn" href="dat-banh.html">Đặt ngay</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/banh-ngot-2.jpg" width="600" height="400">
+          <h3>Mousse xoài</h3>
+          <p>Mousse mát lạnh vị xoài cát.</p>
+          <div class="card-footer">
+            <span class="price">280.000đ</span>
+            <a class="btn" href="dat-banh.html">Đặt ngay</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/banh-ngot-3.jpg" width="600" height="400">
+          <h3>Bánh su kem</h3>
+          <p>Hộp 10 chiếc vỏ giòn nhân vani.</p>
+          <div class="card-footer">
+            <span class="price">60.000đ</span>
+            <a class="btn" href="dat-banh.html">Đặt ngay</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">Mới</span>
+          <img src="images/banh-ngot-4.jpg" width="600" height="400">
+          <h3>Tiramisu</h3>
+          <p>Cà phê, mascarpone, bột cacao.</p>
+          <div class="card-footer">
+            <span class="price">75.000đ</span>
+            <a class="btn" href="dat-banh.html">Đặt ngay</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/banh-ngot-5.jpg" width="600" height="400">
+          <h3>Bánh mì hoa cúc</h3>
+          <p>Thơm bơ, mềm xốp, kiểu Pháp.</p>
+          <div class="card-footer">
+            <span class="price">95.000đ</span>
+            <a class="btn" href="dat-banh.html">Đặt ngay</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/banh-ngot-6.jpg" width="600" height="400">
+          <h3>Croissant bơ</h3>
+          <p>Vỏ nhiều lớp, nướng trong ngày.</p>
+          <div class="card-footer">
+            <span class="price">35.000đ</span>
+            <a class="btn" href="dat-banh.html">Đặt ngay</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bang-gia">
+      <title>
+        <h2>Bảng Giá</h2>
+      </title>
+      <table class="showtime-table">
+      <caption>Bảng giá bánh kem theo cỡ</caption>
+            <thead>
+              <tr>
+                <th scope="col" rowspan="2">Loại bánh</th>
+                <th scope="col" rowspan="2">Cỡ</th>
+                <th scope="colgroup" colspan="3">Giá (đồng)</th>
+              </tr>
+              <tr>
+                <th scope="col">Bánh kem dâu</th>
+                <th scope="col">Mousse xoài</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" rowspan="2">Bánh kem dâu</th>
+                <td>16cm</td>
+                <td>20cm</td>
+              </tr>
+              <tr>
+                <td>250.000</td>
+                <td>350.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Mousse xoài</th>
+                <td>16cm</td>
+                <td>280.000</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="5">Đặt trước 1 ngày, giao nội thành miễn phí.</td>
+              </tr>
+            </tfoot>
+          </table>
+    </section>
+  </main>
+
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container">
+      <p>Lúa Mì Bakery – 18 Hàng Bông, Hà Nội</p>
+      <p><a href="https://www.facebook.com/luami.demo"target="_blank" rel="noopener">Facebook Lúa Mì Bakery</a></p>
+    </div>
+  </footer>
+</body>
+</html>
